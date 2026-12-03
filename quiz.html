@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Interativo - Huíla, a tua Saúde!</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- MENU DE NAVEGAÇÃO -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="img/Logotipo.png" alt="Logótipo Huíla, a tua Saúde" height="70" class="me-2">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="artigos/mpox.html">Artigos</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="quiz.html">Quiz Interativo</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CONTEÚDO DO QUIZ -->
+    <main class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <div class="card card-custom p-4 text-center">
+                    <h2 class="mb-4" style="color: var(--azul-logo); font-weight: bold;">Quiz de Saúde</h2>
+                    
+                    <!-- Barra de Progresso -->
+                    <div class="progress mb-4" style="height: 10px;">
+                        <div id="progresso" class="progress-bar" role="progressbar" style="width: 0%; background-color: var(--verde-logo);"></div>
+                    </div>
+
+                    <!-- Contador de Perguntas -->
+                    <p class="text-muted small mb-2" id="contador-perguntas">Pergunta 1 de 10</p>
+
+                    <!-- Texto da Pergunta -->
+                    <h4 id="pergunta-texto" class="mb-4">A carregar...</h4>
+
+                    <!-- Botões de Resposta -->
+                    <div id="opcoes" class="d-grid gap-2">
+                        <button class="btn btn-outline-azul btn-lg" onclick="verificarResposta(true)">Verdade</button>
+                        <button class="btn btn-outline-danger btn-lg" onclick="verificarResposta(false)">Mito</button>
+                    </div>
+
+                    <!-- Feedback (Certo/Errado) -->
+                    <div id="feedback" class="mt-4 fw-bold fs-5"></div>
+                    
+                    <!-- Botão Próxima Pergunta -->
+                    <button id="btn-proximo" class="btn btn-verde mt-3 d-none" onclick="proximaPergunta()">Próxima Pergunta ➔</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="container">
+            <p class="mb-1">&copy; 2026 Huíla, a tua Saúde! - Projeto de Multimédia.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- O NOSSO JAVASCRIPT -->
+    <script src="js/script.js"></script>
+</body>
+</html>

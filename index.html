@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huíla, a tua Saúde!</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NOVA BARRA SUPERIOR (Top Bar) -->
+    <div class="top-bar d-none d-md-block">
+        <div class="container">
+            <ul class="nav justify-content-start">
+                <li class="nav-item"><a class="nav-link active" href="index.html">INÍCIO</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">BUSCAR MÉDICO</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">AGENDAR EXAME</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">MÉDICO RESPONDE</a></li>
+                <li class="nav-item"><a class="nav-link" href="artigos/mpox.html">NOTÍCIAS</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- MENU DE NAVEGAÇÃO PRINCIPAL -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="img/Logotipo.png" alt="Logótipo Huíla, a tua Saúde" height="70" class="me-2">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="artigos/mpox.html">Artigos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz Interativo</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CABEÇALHO (HERO) - COM EFEITO MÁQUINA -->
+    <header class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-5 fw-bold" id="titulo-maquina"></h1>
+            <p class="lead mt-2" id="subtitulo-maquina"></p>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container mt-5">
+        
+        <!-- SECÇÃO 1: GRELHA DE NOTÍCIAS -->
+        <div class="d-flex justify-content-between align-items-center mb-4 border-bottom pb-2">
+            <h2 style="color: var(--azul-logo); font-weight: bold;">Assuntos Recentes</h2>
+            <a href="#" class="text-decoration-none" style="color: var(--verde-logo); font-weight: bold;">Ver todos ➔</a>
+        </div>
+
+        <div class="row">
+            <!-- 1. Mpox (Destaque) - Imagem Local -->
+            <div class="col-lg-6 mb-4">
+                <div class="card card-custom h-100">
+                    <img src="img/mpox.webp" class="card-img-top" alt="Vírus Mpox" style="height: 250px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge mb-2" style="background-color: var(--verde-logo); align-self: flex-start;">DOENÇAS INFECIOSAS</span>
+                        <h3 class="card-title h4">Mpox (varíola dos macacos): sintomas, transmissão e tratamento</h3>
+                        <p class="card-text text-muted flex-grow-1">Doença rara causada por um vírus que provoca sintomas como calafrios, dor muscular, cansaço excessivo e bolhas na pele que podem coçar ou doer.</p>
+                        <a href="artigos/mpox.html" class="btn btn-outline-azul mt-2 align-self-start">Ler Artigo Completo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Clima (Destaque) - Imagem Local -->
+            <div class="col-lg-6 mb-4">
+                <div class="card card-custom h-100">
+                    <img src="img/clima.webp" class="card-img-top" alt="Doenças e mudanças de clima" style="height: 250px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge mb-2" style="background-color: var(--azul-logo); align-self: flex-start;">DOENÇAS E CONDIÇÕES</span>
+                        <h3 class="card-title h4">O impacto das mudanças de clima na saúde</h3>
+                        <p class="card-text text-muted flex-grow-1">Mudanças de clima, como calor intenso, secas e chuvas fortes podem provocar ou agravar problemas respiratórios e cardiovasculares.</p>
+                        <a href="artigos/clima.html" class="btn btn-outline-azul mt-2 align-self-start">Ler Artigo Completo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Nutrição - Imagem Local -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card card-custom h-100">
+                    <img src="img/comidahuila.webp" class="card-img-top" alt="Alimentação saudável" style="height: 180px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge mb-2" style="background-color: var(--verde-logo); align-self: flex-start;">NUTRIÇÃO</span>
+                        <h5 class="card-title">Dieta equilibrada: O que comer na Huíla</h5>
+                        <p class="card-text small text-muted flex-grow-1">Descobre os benefícios da mandioca e do feijão local para a tua energia.</p>
+                        <a href="artigos/nutricao.html" class="text-decoration-none mt-2 fw-bold" style="color: var(--azul-logo);">Saber mais ➔</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Saúde Mental (Ansiedade) -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card card-custom h-100">
+                    <img src="https://images.unsplash.com/photo-1550831107-1553da8c8464?auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Ansiedade e saúde mental" style="height: 180px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge mb-2" style="background-color: var(--azul-logo); align-self: flex-start;">SAÚDE MENTAL</span>
+                        <h5 class="card-title">Como controlar a ansiedade no dia a dia</h5>
+                        <p class="card-text small text-muted flex-grow-1">Dicas práticas para manter a calma e melhorar a qualidade do sono.</p>
+                        <a href="artigos/ansiedade.html" class="text-decoration-none mt-2 fw-bold" style="color: var(--azul-logo);">Saber mais ➔</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Malária - Imagem Local -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card card-custom h-100">
+                    <img src="img/malaria.jpg" class="card-img-top" alt="Prevenção da malária" style="height: 180px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge mb-2" style="background-color: var(--verde-logo); align-self: flex-start;">PREVENÇÃO</span>
+                        <h5 class="card-title">Malária: Como prevenir em época chuvosa</h5>
+                        <p class="card-text small text-muted flex-grow-1">Medidas simples para evitar a proliferação de mosquitos em casa.</p>
+                        <a href="artigos/malaria.html" class="text-decoration-none mt-2 fw-bold" style="color: var(--azul-logo);">Saber mais ➔</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Higienização Diária - Imagem Local -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card card-custom h-100">
+                    <img src="img/hijienizacao.webp" class="card-img-top" alt="Higienização diária" style="height: 180px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge mb-2" style="background-color: var(--azul-logo); align-self: flex-start;">HIGIENE</span>
+                        <h5 class="card-title">Higienização diária: O guia completo</h5>
+                        <p class="card-text small text-muted flex-grow-1">Cuidados essenciais para manter o corpo limpo e protegido contra doenças.</p>
+                        <a href="artigos/higienizacao.html" class="text-decoration-none mt-2 fw-bold" style="color: var(--azul-logo);">Saber mais ➔</a>
+                    </div>
+                </div>
+            </div>
+        </div> 
+
+        <!-- SECÇÃO 2: SAÚDE A-Z E CATEGORIAS -->
+        <div class="row mt-5 pt-4 border-top">
+            <div class="col-12">
+                <h2 class="mb-4" style="color: var(--texto-escuro); font-weight: bold;">Saúde A-Z ➔</h2>
+                
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                    <a href="#" class="btn btn-categoria">Doenças e Condições</a>
+                    <a href="#" class="btn btn-categoria">Sintomas</a>
+                    <a href="#" class="btn btn-categoria">Bulas e Remédios</a>
+                    <a href="#" class="btn btn-categoria">Exames</a>
+                    <a href="#" class="btn btn-categoria">Tratamentos Naturais</a>
+                    <a href="#" class="btn btn-categoria">Saúde do Bebé</a>
+                    <a href="#" class="btn btn-categoria">Vida Íntima</a>
+                    <a href="#" class="btn btn-categoria">Saúde da Mulher</a>
+                    <a href="#" class="btn btn-categoria">Saúde do Homem</a>
+                    <a href="#" class="btn btn-categoria">Primeiros Socorros</a>
+                </div>
+
+                <h3 class="mt-4 mb-3" style="color: var(--texto-escuro); font-weight: bold;">Nutrição ➔</h3>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                    <a href="#" class="btn btn-categoria">Emagrecer</a>
+                    <a href="#" class="btn btn-categoria">Dietas</a>
+                    <a href="#" class="btn btn-categoria">Alimentos</a>
+                    <a href="#" class="btn btn-categoria">Suplementos Alimentares</a>
+                </div>
+
+                <h3 class="mt-4 mb-3" style="color: var(--texto-escuro); font-weight: bold;">Gravidez ➔</h3>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                    <a href="#" class="btn btn-categoria">Semanas de Gravidez</a>
+                    <a href="#" class="btn btn-categoria">Gravidez Saudável</a>
+                    <a href="#" class="btn btn-categoria">Parto</a>
+                    <a href="#" class="btn btn-categoria">Amamentação</a>
+                </div>
+
+                <h3 class="mt-4 mb-3" style="color: var(--texto-escuro); font-weight: bold;">Bem-estar ➔</h3>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                    <a href="#" class="btn btn-categoria">Beleza e Estética</a>
+                    <a href="#" class="btn btn-categoria">Fitness</a>
+                    <a href="#" class="btn btn-categoria">Sono</a>
+                    <a href="#" class="btn btn-categoria">Saúde Mental</a>
+                    <a href="#" class="btn btn-categoria">Saúde Bucal</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECÇÃO 3: TESTEMUNHOS -->
+        <div class="mt-5 pt-4 border-top">
+            <h2 class="mb-4" style="font-weight: bold;">Testemunhos</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card card-custom h-100" style="background-color: #f0f8ff;">
+                        <div class="card-body p-4">
+                            <i class="bi bi-chat-quote-fill fs-1" style="color: var(--azul-logo);"></i>
+                            <p class="card-text mt-3 fst-italic">"O site contém muitas informações importantes. Só tenho que agradecer pelos conhecimentos de suma qualidade e sabedoria. Muito obrigado!"</p>
+                            <hr style="border-color: #cce5ff;">
+                            <h6 class="fw-bold mb-0">Taynah Costa</h6>
+                            <small class="text-muted">28/09/2026</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card card-custom h-100" style="background-color: #f0f8ff;">
+                        <div class="card-body p-4">
+                            <i class="bi bi-chat-quote-fill fs-1" style="color: var(--azul-logo);"></i>
+                            <p class="card-text mt-3 fst-italic">"Didático, muito explicativo e com ótimas recomendações. Este site é TOP!"</p>
+                            <hr style="border-color: #cce5ff;">
+                            <h6 class="fw-bold mb-0">Rayanne Barbosa</h6>
+                            <small class="text-muted">17/09/2026</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECÇÃO 4: CONTEÚDOS MAIS RECENTES -->
+        <div class="mt-5 pt-4 border-top mb-5">
+            <h2 class="mb-4" style="font-weight: bold;">Conteúdos mais recentes</h2>
+            
+            <div class="list-group list-group-flush">
+                
+                <div class="list-group-item py-3 border-bottom">
+                    <span class="badge-custom">DOENÇAS INFECIOSAS</span>
+                    <a href="artigos/mpox.html" class="text-decoration-none">
+                        <h5 class="titulo-recente mb-1">Mpox (varíola dos macacos): sintomas, transmissão, tratamento e cura</h5>
+                    </a>
+                    <small class="text-muted d-block">Criado em 03/12/2026</small>
+                </div>
+
+                <div class="list-group-item py-3 border-bottom">
+                    <span class="badge-custom">HIGIENE</span>
+                    <a href="artigos/higienizacao.html" class="text-decoration-none">
+                        <h5 class="titulo-recente mb-1">Higienização diária: O guia completo para a tua saúde</h5>
+                    </a>
+                    <small class="text-muted d-block">Criado em 03/12/2026</small>
+                </div>
+
+                <div class="list-group-item py-3 border-bottom">
+                    <span class="badge-custom">SAÚDE A-Z</span>
+                    <a href="artigos/clima.html" class="text-decoration-none">
+                        <h5 class="titulo-recente mb-1">Medula óssea: o que é, onde fica, tipos (e como ser doador?)</h5>
+                    </a>
+                    <small class="text-muted d-block">Criado em 03/12/2026</small>
+                </div>
+                
+                <div class="list-group-item py-3 border-bottom">
+                    <span class="badge-custom">TRATAMENTOS NATURAIS</span>
+                    <a href="artigos/nutricao.html" class="text-decoration-none">
+                        <h5 class="titulo-recente mb-1">Pomada Basilícão: para que serve, como usar e efeitos colaterais</h5>
+                    </a>
+                    <small class="text-muted d-block">Criado em 03/12/2026</small>
+                </div>
+                
+                <div class="list-group-item py-3 border-bottom">
+                    <span class="badge-custom">SAÚDE A-Z</span>
+                    <a href="artigos/ansiedade.html" class="text-decoration-none">
+                        <h5 class="titulo-recente mb-1">Bota de compressão pneumática: para que serve (e como usar)</h5>
+                    </a>
+                    <small class="text-muted d-block">Criado em 03/12/2026</small>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <a href="#" class="btn btn-outline-azul rounded-pill px-4">VER MAIS CONTEÚDOS ➔</a>
+            </div>
+        </div>
+
+        <!-- SECÇÃO 5: BANNER DO QUIZ -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="card border-0 shadow-sm p-4 text-center" style="background: linear-gradient(135deg, var(--azul-logo) 0%, #2a9bd6 100%); color: white; border-radius: 15px;">
+                    <h3 class="mb-3">Pronto para testar os teus conhecimentos?</h3>
+                    <p class="mb-4">Responder a 3 perguntas rápidas sobre saúde e nutrição.</p>
+                    <a href="quiz.html" class="btn btn-light btn-lg fw-bold text-dark px-5">Jogar Quiz Agora</a>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="container">
+            <p class="mb-1">&copy; 2026 Huíla, a tua Saúde! - Projeto de Multimédia.</p>
+            <p class="small text-muted">Aviso: O conteúdo deste site é meramente informativo e não substitui a consulta de um profissional de saúde.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- O NOSSO JAVASCRIPT (Efeito Máquina) -->
+    <script src="js/script.js"></script>
+</body>
+</html>
